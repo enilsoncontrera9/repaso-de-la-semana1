@@ -1,0 +1,1 @@
+repaso de las actividades y recordatorio de los comandos como git clone, git init, git add, git status, git commit, git push y git log.
